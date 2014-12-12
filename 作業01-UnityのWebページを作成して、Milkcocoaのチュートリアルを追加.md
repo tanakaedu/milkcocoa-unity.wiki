@@ -1,26 +1,4 @@
-# 目指すもの
-- Milkcocoaの通信を使って、以下を行う
- - milkcocoaのIDでユーザー特定
- - 名前とメッセージをUnityのオブジェクトの下に表示
- - 矢印キーでUnityのオブジェクトを操作
-
-# 通信するオブジェクト
-- nm:ユーザー名(ユニークであること)
-- msg:メッセージ
-- velx:X速度
-- vely:y速度
-
-# 作業予定
-- ログイン機能
- - Unity側：spawnPlayer(id)を作成し、指定のIDを持ったプレイヤーをInstanciate()する
- - JavaScript側：buttonを押したら実行
- - getCurrentUser(callback)で、idを取得
- - idを指定して、UnityのspawnPlayer(id)を呼び出す
-
-- 
-
-# 作業手順
-## Unityで基本的な状態を作成
+# Unityで基本的な状態を作成
 - Unityで新規プロジェクトを作成
 - Cubeで画面の外に枠を作る
 - プレイヤー代わりのSphereを作成し、Playerとい名前にする
@@ -30,7 +8,7 @@
 - File > Save Projectで、プロジェクトを保存
 ![Unity画面イメージ1](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img00_00.png)
 
-## WebPlayerの設定
+# WebPlayerの設定
 - File > Build Settingsを呼び出す
 - セーブしたシーンを、[Scenes In Build]欄にドラッグ＆ドロップ
 - [Player Settings]を押して、ResolutionのDefault Screen WidthとDefault Screen Heightをブラウザに表示したいピクセル数にする(640,360など)
@@ -40,7 +18,7 @@
 
 正しく設定できていれば以上でブラウザ上でUnityが動作する。今後は、File > Build Settings > Build And Run でリビルドできる。
 
-## MilkcocoaをUnityのWebページに埋め込む
+# MilkcocoaをUnityのWebページに埋め込む
 - [Milkcocoaの公式サイトのチュートリアル](https://mlkcca.com/tutorial/page1.html)にアクセスして、index.htmlを開く
 - Buildで保存先に指定したフォルダを開き、web.htmlをコピーして、index.htmlなどに名前を変更する(web.htmlはリビルドするたびにUnityによって上書きされるので、別のファイルに取っておかないとコードが消えてしまう)
 - index.htmlをVisual Studioなどで開く
@@ -198,12 +176,12 @@
 - ブラウザでUnityのwebページフォルダ内のindex.htmlを開く。プラグインがブロックされたら、「今回はすべてのプラグインを実行」を選択して実行。
 - テキストエリアに文字を入力して、send buttonで、テキストが送れるかを確認する。まだtextboxの内容は送信されない。
 
-## 送信するデータの仕様
+# 送信するデータの仕様
 - チャットのサンプルではPush()でメッセージをDataStoreに記録しているが、今回はデータを記録する必要がないので、Send()で送信する。
 - 送信のタイミングは、UnityのUpdate()内で、キー操作をチェックして、移動速度が決まったら、JavaScriptの送信メソッドを呼ぶ。
 - JavaScriptの送信メソッドは、velxとvelyを受け取り、それにWebページからnmとmsgを取得して、オブジェクトにまとめてSend()する。
 
-## UnityからJavaScriptの命令の呼び出し方
+# UnityからJavaScriptの命令の呼び出し方
 [Unity公式サイトのDOCUMENTATION](http://docs.unity3d.com/Manual/UnityWebPlayerandbrowsercommunication.html)より。
 
 ```cs
@@ -212,20 +190,20 @@ Application.ExternalCall("JavaScriptのメソッド名","引数");
 
 - 引数は1つの文字列のみなので、JSON文字列でvelxとvelyを送信する
 
-## 最初の1回目
+# 最初の1回目
 - JavaScriptのbuttonを押すと、Unityに自分のIDが送られて、自分用のゲームオブジェクトが生成される
 
 
-## 他のユーザー情報の受け取り
+# 他のユーザー情報の受け取り
 - JavaScriptでメッセージを受け取る
 - Unityの関数を呼び出して、送られてきたデータを記録。登場しているプレイヤーに該当IDがない場合は新規作成
 - 各ゲームオブジェクトのUpdate()内で記録されているデータから、自分のIDのものを取り出して移動
 
 
-## 送信メソッドを作成する
+# 送信メソッドを作成する
 
 
-## 送信するデータの内容を書き換える
+# 送信するデータの内容を書き換える
 最初はメッセージのみを送信しているので、設計通り、nm、msg、velx、velyを送信する設計にする。
 
 
