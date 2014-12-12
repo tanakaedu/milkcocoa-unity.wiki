@@ -160,7 +160,6 @@
 				</div>
 			</div>
 		</div>
-        <input type="text" name="" id="nm" maxlength="16" />
         <textarea name="" id="msg" cols="30" rows="4"></textarea>
         <button name="button" onClick="clickEvent()">send message!</button>
         <ul id="board"></ul>
@@ -174,40 +173,5 @@
 - [Milkcocoaの公式ページ](https://mlkcca.com/tutorial/page1.html)のmain.jsをコピーして、上で作成したmain.jsに貼り付ける
 - Milkcocoaにログインして、アプリのJavaScriptコードをコピーして、上のmain.jsの1行目に上書きする
 - ブラウザでUnityのwebページフォルダ内のindex.htmlを開く。プラグインがブロックされたら、「今回はすべてのプラグインを実行」を選択して実行。
-- テキストエリアに文字を入力して、send buttonで、テキストが送れるかを確認する。まだtextboxの内容は送信されない。
-
-# 送信するデータの仕様
-- チャットのサンプルではPush()でメッセージをDataStoreに記録しているが、今回はデータを記録する必要がないので、Send()で送信する。
-- 送信のタイミングは、UnityのUpdate()内で、キー操作をチェックして、移動速度が決まったら、JavaScriptの送信メソッドを呼ぶ。
-- JavaScriptの送信メソッドは、velxとvelyを受け取り、それにWebページからnmとmsgを取得して、オブジェクトにまとめてSend()する。
-
-# UnityからJavaScriptの命令の呼び出し方
-[Unity公式サイトのDOCUMENTATION](http://docs.unity3d.com/Manual/UnityWebPlayerandbrowsercommunication.html)より。
-
-```cs
-Application.ExternalCall("JavaScriptのメソッド名","引数");
-```
-
-- 引数は1つの文字列のみなので、JSON文字列でvelxとvelyを送信する
-
-# 最初の1回目
-- JavaScriptのbuttonを押すと、Unityに自分のIDが送られて、自分用のゲームオブジェクトが生成される
-
-
-# 他のユーザー情報の受け取り
-- JavaScriptでメッセージを受け取る
-- Unityの関数を呼び出して、送られてきたデータを記録。登場しているプレイヤーに該当IDがない場合は新規作成
-- 各ゲームオブジェクトのUpdate()内で記録されているデータから、自分のIDのものを取り出して移動
-
-
-# 送信メソッドを作成する
-
-
-# 送信するデータの内容を書き換える
-最初はメッセージのみを送信しているので、設計通り、nm、msg、velx、velyを送信する設計にする。
-
-
-
-
-
+- テキストエリアに文字を入力して、send buttonでテキストが送れるかを確認する。
 
