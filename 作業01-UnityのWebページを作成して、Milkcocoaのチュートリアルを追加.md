@@ -7,6 +7,7 @@
 - File > Save Sceneで、任意の名前でシーンを保存
 - File > Save Projectで、プロジェクトを保存
 ![Unity画面イメージ1](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img00_00.png)
+- Playerをプレハブ化したら、[Hierarchy]の[Player]は削除する
 
 # WebPlayerの設定
 - File > Build Settingsを呼び出す
