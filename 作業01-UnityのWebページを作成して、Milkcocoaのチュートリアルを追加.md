@@ -175,3 +175,6 @@
 - ブラウザでUnityのwebページフォルダ内のindex.htmlを開く。プラグインがブロックされたら、「今回はすべてのプラグインを実行」を選択して実行。
 - テキストエリアに文字を入力して、send buttonでテキストが送れるかを確認する。
 
+
+![Unity画面イメージ2](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img00_01.png)
+
