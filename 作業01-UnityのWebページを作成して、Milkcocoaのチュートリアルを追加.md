@@ -13,6 +13,7 @@
 
 
 ## シーンを作成する
+- [GameObject]>[Create Other]>[Directional Light]で平行光を設定。
 - [Game]ビューの[Free Aspect]をクリックして、[Web(640x360)]を選択。
 - [Hierarchy]ビューから[Main Camera]を選択して、[Position]のYを0にする。
 - Cubeで画面の外に枠を作る
