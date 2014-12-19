@@ -1,5 +1,19 @@
 # Unityで基本的な状態を作成
-- Unityで新規プロジェクトを作成
+- Unityで新規プロジェクトを作成(milkunityなど)
+- File > Save Sceneで、任意の名前でシーンを保存(milkunityなど)
+
+## WebPlayerを設定する
+- File > Build Settingsを呼び出す
+- セーブしたシーンを、[Scenes In Build]欄にドラッグ＆ドロップ
+- [Player Settings]を押して、ResolutionのDefault Screen WidthとDefault Screen Heightをブラウザに表示したいピクセル数にする(640,360など)
+- [Build]を押して、[新しいフォルダ]を押し、webなどのフォルダを作成して、そのフォルダをビルド先に選択する
+
+必要があれば、Unityのプラグインをインストールする。ブロックされた場合は、ブラウザの「今回はすべてのプラグインを実行」などのリンクを押して実行する。
+正しく設定できていれば以上でブラウザ上でUnityが動作する。今後は、File > Build Settings > Build And Run でリビルドできる。
+
+
+## シーンを作成する
+- [Game]ビューの[Free Aspect]をクリックして、[Web]を選択。
 - Cubeで画面の外に枠を作る
 - プレイヤー代わりのSphereを作成し、Playerとい名前にする
 - Playerの子供に2つ3D Textを作成して、それぞれNameとMesという名前にして、Playerの下に配置
@@ -7,20 +21,10 @@
 - Component>Physics>Rigidbodyを選択して、リジッドボディを追加する
 - RigidbodyのInspectorからUse Gravityのチェックを外す
 - Playerをプレハブにする
-- File > Save Sceneで、任意の名前でシーンを保存
 - File > Save Projectで、プロジェクトを保存
 ![Unity画面イメージ1](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img00_00.png)
 - Playerをプレハブ化したら、[Hierarchy]の[Player]は削除する
 
-# WebPlayerの設定
-- File > Build Settingsを呼び出す
-- セーブしたシーンを、[Scenes In Build]欄にドラッグ＆ドロップ
-- [Player Settings]を押して、ResolutionのDefault Screen WidthとDefault Screen Heightをブラウザに表示したいピクセル数にする(640,360など)
-- [Build]を押して、[新しいフォルダ]を押し、webなどのフォルダを作成して、そのフォルダをビルド先に選択する
-
-必要があれば、Unityのプラグインをインストールする。ブロックされた場合は、ブラウザの「今回はすべてのプラグインを実行」などのリンクを押して実行する。
-
-正しく設定できていれば以上でブラウザ上でUnityが動作する。今後は、File > Build Settings > Build And Run でリビルドできる。
 
 # MilkcocoaをUnityのWebページに埋め込む
 - [Milkcocoaの公式サイトのチュートリアル](https://mlkcca.com/tutorial/page1.html)にアクセスして、index.htmlを開く
