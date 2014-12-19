@@ -15,6 +15,7 @@
 - [こちら](http://docs.unity3d.com/Manual/UnityWebPlayerandbrowsercommunication.html)をみると、BrowserとUnityのWeb Playerで連携ができそう。
 - Web Player以外で動かしたい場合は、データの受け渡し用のWebページを作成して、そのページにUnityからアクセスする方法もあるかも。
  - 以下で、Node.jsを使ってMilkcocoaをサーバで動かすことができるとのこと。WebAPI的にMilkcocoaとやりとりできるようにすれば、Web Playerを使わなくてよさそう。
+[n0bisuke フロント開発でメチャ活躍するMilkcocoaがサーバー側(Node.js)でも活躍してくれた。](http://qiita.com/n0bisuke/items/c6fa760e4bb480e95d2f)
 
 
 # 利用するメリット・デメリット
