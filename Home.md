@@ -14,11 +14,12 @@
 - javascript部分がUnityからは動かないだろうから、Webブラウザとの連携が必要と思われる。
 - [こちら](http://docs.unity3d.com/Manual/UnityWebPlayerandbrowsercommunication.html)をみると、BrowserとUnityのWeb Playerで連携ができそう。
 - Web Player以外で動かしたい場合は、データの受け渡し用のWebページを作成して、そのページにUnityからアクセスする方法もあるかも。
+ - 以下で、Node.jsを使ってMilkcocoaをサーバで動かすことができるとのこと。WebAPI的にMilkcocoaとやりとりできるようにすれば、Web Playerを使わなくてよさそう。
 
 
 # 利用するメリット・デメリット
 - Web Playerでよい場合は簡単そう。
-- Unity自身も通信のコンポーネントは持っているので、あえてmilkcocoaを利用するメリットがあるかは考える必要あり。
+- Unity自身も通信のコンポーネントは持っているので、手間がかかるようであれば、あえてmilkcocoaを利用するメリットは低いかもしれない。
 
 
 # その他メモ
