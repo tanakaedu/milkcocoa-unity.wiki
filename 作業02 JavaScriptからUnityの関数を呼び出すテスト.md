@@ -4,7 +4,6 @@
 - JavaScript
  - 必要なインターフェースや変数を追加(名前の入力欄と、send message!をloginに変更)
  - loginを押すと、Unityで作成したログイン関数を呼び出すようにする
- - ログインを実行したら、loginをsend message!に変更して、次からはUnityのログインは呼び出さないようにする
 
 
 # Unityでの作業
@@ -93,54 +92,5 @@ function clickEvent(){
 - 上書き保存をする。
 - UnityのWebページに保存していたindex.htmlを呼び出して再読み込み
 - 名前の欄に何か文字を入力して、loginボタンを押したら、Unityに球が表示され、名前が変更されているのを確認する。
-
-
-# ログインの実装
-JavaScriptからUnityへのデータの受け渡しに成功したら、ログイン機能を実装する。
-
-## Unity側の処理を実装
-### CMilkcocoa.csに、指定の名前のプレイヤーを探して、インスタンスを返す関数を作成
-- 
-
-
-
-◦Unity側：spawnPlayer(id)を作成し、指定のIDを持ったプレイヤーをInstanciate()する
-◦JavaScript側：buttonを押したら実行
-◦getCurrentUser(callback)で、idを取得
-◦idを指定して、UnityのspawnPlayer(id)を呼び出す
-
-
-# 送信するデータの仕様
-- チャットのサンプルではPush()でメッセージをDataStoreに記録しているが、今回はデータを記録する必要がないので、Send()で送信する。
-- 送信のタイミングは、UnityのUpdate()内で、キー操作をチェックして、移動速度が決まったら、JavaScriptの送信メソッドを呼ぶ。
-- JavaScriptの送信メソッドは、velxとvelyを受け取り、それにWebページからnmとmsgを取得して、オブジェクトにまとめてSend()する。
-
-# UnityからJavaScriptの命令の呼び出し方
-[Unity公式サイトのDOCUMENTATION](http://docs.unity3d.com/Manual/UnityWebPlayerandbrowsercommunication.html)より。
-
-```cs
-Application.ExternalCall("JavaScriptのメソッド名","引数");
-```
-
-- 引数は1つの文字列のみなので、JSON文字列でvelxとvelyを送信する
-
-# 最初の1回目
-- JavaScriptのbuttonを押すと、Unityに自分のIDが送られて、自分用のゲームオブジェクトが生成される
-
-
-# 他のユーザー情報の受け取り
-- JavaScriptでメッセージを受け取る
-- Unityの関数を呼び出して、送られてきたデータを記録。登場しているプレイヤーに該当IDがない場合は新規作成
-- 各ゲームオブジェクトのUpdate()内で記録されているデータから、自分のIDのものを取り出して移動
-
-
-# 送信メソッドを作成する
-
-
-# 送信するデータの内容を書き換える
-最初はメッセージのみを送信しているので、設計通り、nm、msg、velx、velyを送信する設計にする。
-
-
-
 
 
