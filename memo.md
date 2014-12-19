@@ -32,3 +32,25 @@ Application.ExternalCall("JavaScriptのメソッド名","引数");
 
 
 
+- ログイン:login(user)
+ - milkcocoaから、ユーザー名とメッセージをUnityのlogin(user)に送る。
+ - entryPlayer(名前,メッセージ,Vector3,true)として、プレイヤーを生成。
+ - 同じ名前のプレイヤーがいたらエラーを返す。
+ - 成功したら、成功を返す。
+ - 最初の通信が成功したら、ユーザー名は変更不可にする(readOnly = false)
+
+- ユーザー登録：entryPlayer(名前,メッセージ,Vector3,本人フラグ))
+ - 登録済みかをチェック
+ - 登録済みの時で、本人フラグがtrueの時、エラーを返す。
+ - 送られてきたユーザー名でオブジェクトを生成して、名前、メッセージ、座標、本人フラグを記録する。
+
+- 座標送信：sendPlayerData(名前、メッセージ、x,y,z)
+ - UnityからJavaScriptを呼び出す
+ - JSON送信
+
+- 座標反映：sendReceivedData(名前、メッセージ、x,y,z)
+ - JavaScriptから呼び出す。
+ - milkcocoaで受け取った名前、メッセージ、x,y,zをUnityに渡す
+
+
+
