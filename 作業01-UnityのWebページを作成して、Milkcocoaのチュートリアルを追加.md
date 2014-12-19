@@ -13,7 +13,8 @@
 
 
 ## シーンを作成する
-- [Game]ビューの[Free Aspect]をクリックして、[Web]を選択。
+- [Game]ビューの[Free Aspect]をクリックして、[Web(640x360)]を選択。
+- [Hierarchy]ビューから[Main Camera]を選択して、[Position]のYを0にする。
 - Cubeで画面の外に枠を作る
 - プレイヤー代わりのSphereを作成し、Playerとい名前にする
 - Playerの子供に2つ3D Textを作成して、それぞれNameとMesという名前にして、Playerの下に配置
