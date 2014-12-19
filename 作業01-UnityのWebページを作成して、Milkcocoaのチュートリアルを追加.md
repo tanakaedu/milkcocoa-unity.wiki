@@ -30,10 +30,8 @@
 
 
 # MilkcocoaをUnityのWebページに埋め込む
-- [Milkcocoaの公式サイトのチュートリアル](https://mlkcca.com/tutorial/page1.html)にアクセスして、index.htmlを開く
 - Buildで保存先に指定したフォルダを開き、web.htmlをコピーして、index.htmlなどに名前を変更する(web.htmlはリビルドするたびにUnityによって上書きされるので、別のファイルに取っておかないとコードが消えてしまう)
-- index.htmlをVisual Studioなどで開く
-- Milkcocoaのindex.htmlから一部をコピーして、Unityのindex.htmlを以下のように書き換える。
+- index.htmlをVisual Studioなどで開いて、以下のようにする(コピペでよい)
 
 ```html
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
