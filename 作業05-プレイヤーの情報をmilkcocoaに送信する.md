@@ -34,9 +34,58 @@ chatDataStore.on("send",function(data){
 ````
 - 送信用のコルーチンを作成する。コルーチンについては[こちら](http://docs-jp.unity3d.com/Documentation/Manual/Coroutines.html)
 ````cs
-
+	IEnumerator SendMilkcocoa() {
+		while (true) {
+			if (myPlayer != null) {
+				CPlayer pl = myPlayer.GetComponent<CPlayer>();
+				string senddata = WWW.EscapeURL(pl.getPlayerName())
+					+","+WWW.EscapeURL(pl.getMessage())
+					+","+pl.transform.position.x
+					+","+pl.transform.position.y
+					+","+pl.transform.position.z;
+				Application.ExternalCall("sendMyData",senddata);
+			}
+			yield return new WaitForSeconds(SendMilliSec/1000.0f);
+		}
+	}
+````
+- void Start()関数で、コルーチンを呼び出す。
+````cs
+	// Use this for initialization
+	void Start () {
+		StartCoroutine("SendMilkcocoa");
+	}
 ````
 
+### データの受信関数を作成
+CMilkcocoa.csに、以下の関数を追加する。差しあたり以下を処理する。
+- データをURLデコードして、コンマ分割する。
+- 自分と同じ名前の時は処理を無視
+- Playerタグで同じ名前のオブジェクトを探す。
+ - ない場合は、新しいオブジェクトの作成
+ - ある場合は、メッセージを設定する
+````cs
+	public void updateData(string dt) {
+		string [] sepa = {","};
+		string [] param = dt.Split(sepa,System.StringSplitOptions.None);
+		param [0] = WWW.UnEscapeURL (param [0]);
+		param [1] = WWW.UnEscapeURL (param [1]);
 
+		// プレイヤーと同一の時は処理しない
+		if (	(myPlayer != null)
+		&&	(myPlayer.GetComponent<CPlayer> ().getPlayerName ().CompareTo (param [0]) == 0)) {
+			return;
+		}
 
+		GameObject go = getPlayerByName(param[0]);
+		if (go == null) {
+			// 他のプレイヤーとして登録させる
+			go = (GameObject)Instantiate(prefPlayer);
+			go.SendMessage("setPlayerName",param[0]);
+			goPlayers = GameObject.FindGameObjectsWithTag ("Player");
+		}
+		// データを設定
+		go.SendMessage("setMessage",param[1]);
+	}
+````
 
