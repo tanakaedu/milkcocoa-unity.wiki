@@ -31,9 +31,12 @@ chatDataStore.on("send",function(data){
 - 送信間隔のミリ秒を設定できるようにするために、以下の変数を6行目付近に定義。
 ````cs
 	public float SendMilliSec = 100;
-	private float lastTime = 0;
 ````
-- 
+- 送信用のコルーチンを作成する。コルーチンについては[こちら](http://docs-jp.unity3d.com/Documentation/Manual/Coroutines.html)
+````cs
+
+````
+
 
 
 
