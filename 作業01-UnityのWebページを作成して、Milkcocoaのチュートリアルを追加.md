@@ -23,9 +23,9 @@
 - Component>Physics>Rigidbodyを選択して、リジッドボディを追加する
 - RigidbodyのInspectorからUse Gravityのチェックを外す
 - Playerをプレハブにする
+- Playerをプレハブ化したら、[Hierarchy]の[Player]は削除する
 - File > Save Projectで、プロジェクトを保存
 ![Unity画面イメージ1](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img00_00.png)
-- Playerをプレハブ化したら、[Hierarchy]の[Player]は削除する
 
 
 # MilkcocoaをUnityのWebページに埋め込む
