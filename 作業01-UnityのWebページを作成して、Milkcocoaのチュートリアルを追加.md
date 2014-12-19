@@ -3,6 +3,9 @@
 - Cubeで画面の外に枠を作る
 - プレイヤー代わりのSphereを作成し、Playerとい名前にする
 - Playerの子供に2つ3D Textを作成して、それぞれNameとMesという名前にして、Playerの下に配置
+- TagをPlayerに変更する。
+- Component>Physics>Rigidbodyを選択して、リジッドボディを追加する
+- RigidbodyのInspectorからUse Gravityのチェックを外す
 - Playerをプレハブにする
 - File > Save Sceneで、任意の名前でシーンを保存
 - File > Save Projectで、プロジェクトを保存
