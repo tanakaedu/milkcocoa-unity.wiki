@@ -18,6 +18,7 @@
 - Cubeで画面の外に枠を作る
 - プレイヤー代わりのSphereを作成し、Playerとい名前にする
 - Playerの子供に2つ3D Textを作成して、それぞれNameとMesという名前にして、Playerの下に配置
+ - Character Sizeを0.3、Anchorをupper centerにして、縦方向はPositionのYで調整する。
 - TagをPlayerに変更する。
 - Component>Physics>Rigidbodyを選択して、リジッドボディを追加する
 - RigidbodyのInspectorからUse Gravityのチェックを外す
