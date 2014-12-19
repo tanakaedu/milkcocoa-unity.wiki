@@ -15,11 +15,25 @@ function sendMyData(dt) {
 ````
 
 ### milkcocoaから届いたデータをUnityのupdateData()に渡す
-- main.jsの届いたメッセージを
+- main.jsに以下を追加する。
+ - 1行目は、milkcocoaからsendでデータが送られてきた時の処理を設定するためのイベント登録である。
+ - 届いたデータはdata.valueに入っているので、UnityにSendMessage()で送信する。
+````javascript
+chatDataStore.on("send",function(data){
+  u.getUnity().SendMessage("CommMilkcocoa","updateData",data.value);
+});
+````
+- 上書き保存する。
 
 ## Unityの作業
-
-
+### 一定時間ごとにJavaScriptのsendMyDataを呼び出す
+- CMilkcocoa.csをエディタで開く。
+- 送信間隔のミリ秒を設定できるようにするために、以下の変数を6行目付近に定義。
+````cs
+	public float SendMilliSec = 100;
+	private float lastTime = 0;
+````
+- 
 
 
 
