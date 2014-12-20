@@ -9,13 +9,13 @@
 # Unityでの作業
 
 ## Milkcocoaと連携するためのスクリプトを作成
-- [Project]の[Create]>[C# Script]を選択して新規スクリプトを作成し、「CMilkcocoa」などの名前にする。
+- [Project]ビューから[Create]>[C# Script]を選択して新規スクリプトを作成し、「CMilkcocoa」などの名前にする。
 - [GameObject]>[Create Empty]で空のゲームオブジェクトを作成して、「CommMilkcocoa」などの名前にする。
-- [Project]に作成した[CMilkcocoa]をドラッグして、[Hierarchy]に作成した[CommMilkcocoa]にドロップする。
+- 作成した[CMilkcocoa]をドラッグして、[Hierarchy]ビューの[CommMilkcocoa]にドロップする。
 
 
 ## JavaScriptとの通信を試す
-JavaScript側から渡されるデータの形式などを確認するため、まずは受け取った引数をLogで表示する機能を実装する。
+JavaScriptからUnityの関数が呼び出せるかを試すため、まずは受け取った名前をプレイヤーのName欄に表示させる。
 
 - [CMilkcocoa]をダブルクリックして、コードエディタを開く。
 - 生成するPlayerのプレハブを保持するために、5行目に以下を追加する。
