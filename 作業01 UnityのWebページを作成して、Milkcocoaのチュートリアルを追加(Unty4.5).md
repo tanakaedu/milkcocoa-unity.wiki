@@ -3,35 +3,46 @@
 - [File]>[Save Scene]で、任意の名前でシーンを保存(milkunityなど)
 
 ## WebPlayerを設定する
-- [File]>[Build Settings]を呼び出す
-- セーブしたシーンを、[Scenes In Build]欄にドラッグ＆ドロップ
-- [Player Settings]を押して、[Resolution]の[Default Screen Width]と[Default Screen Height]をブラウザに表示したいピクセル数にする(640,360など)
-- [Build]を押して、[新しいフォルダ]を押し、「web」などのフォルダを作成して、そのフォルダをビルド先に選択する
+- [File]>[Build Settings]を呼び出す。
+- 保存したシーンを、[Scenes In Build]欄にドラッグ＆ドロップ。
+- [Platform]欄から[Web Player]を選択して、[Switch Platform]を押す。
+- [Player Settings]を押して、[Inspector]ビューにPlayer Settingsを表示。
+- [Resolution and Presentation]を開き、[Resolution]の[Default Screen Width]と[Default Screen Height]をブラウザに表示したいピクセル数にする(640,360など)。
+- [Build]を押して、[新しいフォルダ]を押し、「web」などのフォルダを作成して、そのフォルダをビルド先に選択する。
 
-必要があれば、Unityのプラグインをインストールする。ブロックされた場合は、ブラウザの「今回はすべてのプラグインを実行」などのリンクを押して実行する。
+以上で、webフォルダ内にUnityをWebブラウザで動かすためのデータが出力される。
+
+- webフォルダを開き、web.htmlをダブルクリックして、Unityがブラウザ上で起動するか確認する。
+- 必要な場合は、UnityのWeb Playerプラグインをインストールしてから、再読み込みを行う。
+- ActiveXなどの実行がブロックされた場合は、ブラウザの「今回はすべてのプラグインを実行」などのリンクを押して実行する。
+
 正しく設定できていれば以上でブラウザ上でUnityが動作する。今後は、[File]>[Build Settings]>[Build And Run]でリビルドできる。
 
 
 ## シーンを作成する
-- [GameObject]>[Create Other]>[Directional Light]で平行光を設定。
 - [Game]ビューの[Free Aspect]をクリックして、[Web(640x360)]を選択。
 - [Hierarchy]ビューから[Main Camera]を選択して、[Position]のYを0にする。
+- [GameObject]>[Create Other]>[Directional Light]で平行光を設定。
 - [GameObject]>[Create Other]>[Cube]で立方体を作成して、画面の外に枠を作る。
-- プレイヤーとして[Sphere]を作成して、「Player」という名前にする。
-- [Player]の子供に2つ[3D Text]を作成して、それぞれ「Name」と「Mes」という名前にして、[Player]の下に配置。
+![Unity画面イメージ1](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img01_00.png)
+- 作成した枠は、Frameなどの名前で空のゲームオブジェクトを作成して、その子供にしておくと整理しやすい。
+- [GameObject]>[Create Other]>[Sphere]を作成して、「Player」という名前にする。
+- [Tag]を[Player]に変更する。
+- [Player]を選択してから、[Component]>[Physics]>[Rigidbody]を選択して、リジッドボディを追加する。
+- [Inspector]ビューの[Rigidbody]欄の[Use Gravity]のチェックを外す。
+- [GameObject]>[Create Other]>[3D Text]で3D Textを2つ作成して、[Player]の子供にする。
+- 作成した3D Textの名前を、「Name」と「Mes」という名前にして、[Player]の下に配置。
  - [Character Size]を0.3、[Anchor]を[upper center]にして、縦方向は[Position]の[Y]で調整する。
  - Unity4.6以降から、[3D Text]が利用できなくなっている。[UI]の[Text]で代用できる。作業方法は後日追記予定。
-- [Tag]を[Player]に変更する。
-- [Component]>[Physics]>[Rigidbody]を選択して、リジッドボディを追加する。
-- [Inspector]ビューの[Rigidbody]欄の[Use Gravity]のチェックを外す。
-- [Player]をプレハブにする。
-- [File]>[Save Project]で、プロジェクトを保存。
-![Unity画面イメージ1](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img00_00.png)
+![Unity画面イメージ1](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img01_01.png)
+- [Player]を[Hierarchy]ビューから[Project]ビューにドラッグ＆ドロップして、プレハブにしておく。
+- [File]>[Save Scene]と[File]>[Save Project]で、保存しておく。
+![Unity画面イメージ2](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img00_00.png)
 
 
 # MilkcocoaをUnityのWebページに埋め込む
-- [Build]で保存先に指定したwebフォルダを開き、web.htmlをコピーして、index.htmlなどに名前を変更する(web.htmlはリビルドするたびにUnityによって上書きされるので、別のファイルに取っておかないとコードが消えてしまう)
-- index.htmlをVisual Studioなどで開いて、以下のようにする(コピペでよい)。
+- 先に生成したwebフォルダを開き、web.htmlをコピーして、index.htmlなどに名前を変更する(web.htmlはリビルドするたびにUnityによって上書きされるので、別のファイルに取っておかないとコードが消えてしまう)
+- index.htmlを開いて、Milkcocoaの読み込みと、テキストエリア、ボタンを追加する。以下に合成したものを示すので、コピペすればよい。
 
 ```html
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
@@ -179,9 +190,12 @@
 </html>
 ```
 
-- webページフォルダ内に新規テキストを作成して、「main.js」というファイル名前にする。
+- 追加したコードは以下の緑色の6行。
+![Unity画面イメージ3](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img01_02.png)
+
+- webフォルダ内に新規テキストを作成して、「main.js」というファイル名にする。
 - [Milkcocoaの公式ページ](https://mlkcca.com/tutorial/page1.html)のmain.jsをコピーして、上で作成したmain.jsに貼り付ける。
-- Milkcocoaにログインして、アプリのJavaScriptコードをコピーして、上のmain.jsの1行目に上書きする。
+- Milkcocoaにログインして、このサンプル用のアプリを作成して、概要にあるJavaScriptコードをコピーして、main.jsの1行目に上書きする。
 - ブラウザでwebページフォルダ内のindex.htmlを開く。プラグインがブロックされたら、「今回はすべてのプラグインを実行」を選択して実行。
 - テキストエリアに文字を入力して、[send button]でテキストが送れるかを確認する。
 
