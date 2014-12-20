@@ -25,7 +25,6 @@
 - [Component]>[Physics]>[Rigidbody]を選択して、リジッドボディを追加する。
 - [Inspector]ビューの[Rigidbody]欄の[Use Gravity]のチェックを外す。
 - [Player]をプレハブにする。
-- [Hierarchy]の[Player]は削除する。
 - [File]>[Save Project]で、プロジェクトを保存。
 ![Unity画面イメージ1](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img00_00.png)
 
