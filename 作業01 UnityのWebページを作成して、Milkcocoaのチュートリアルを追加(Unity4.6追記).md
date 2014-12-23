@@ -36,7 +36,6 @@
  - 【Unity4.5】[Character Size]を0.3、[Anchor]を[upper center]にして、縦方向は[Position]の[Y]で調整する。
  - 【Unity4.6】[Text]の[Inspector]は下にスクロールできる。[Font Size]で大きさを調整、配置を左右中央、[Color]を見やすい色にし、[Pos Y]で見やすい位置に配置する。
 ![Unity画面イメージ1](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img01_01.png)
-- [Player]を[Hierarchy]ビューから[Project]ビューにドラッグ＆ドロップして、プレハブにしておく。
 - [File]>[Save Scene]と[File]>[Save Project]で、保存しておく。
 ![Unity画面イメージ2](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img00_00.png)
 
