@@ -30,10 +30,11 @@
 - [Tag]を[Player]に変更する。
 - [Player]を選択してから、[Component]>[Physics]>[Rigidbody]を選択して、リジッドボディを追加する。
 - [Inspector]ビューの[Rigidbody]欄の[Use Gravity]のチェックを外す。
-- [GameObject]>[Create Other]>[3D Text]で3D Textを2つ作成して、[Player]の子供にする。
-- 作成した3D Textの名前を、「Name」と「Mes」という名前にして、[Player]の下に配置。
- - [Character Size]を0.3、[Anchor]を[upper center]にして、縦方向は[Position]の[Y]で調整する。
- - Unity4.6以降から、[3D Text]が利用できなくなっている。[UI]の[Text]で代用できる。作業方法は後日追記予定。
+- 【Unity4.5】[GameObject]>[Create Other]>[3D Text]で3D Textを2つ作成して、[Player]の子供にする。
+- 【Unity4.6】[GameObject]>[UI]>[Text]で、Textを2つ作成する。[Canvas]が自動的に生成され、[Text]はその下に作成される。
+- 作成したTextの名前を、「Name」と「Mes」という名前にして、[Player]の下に配置(Unity4.6では[Canvas]をPlayerの子供にする)。
+ - 【Unity4.5】[Character Size]を0.3、[Anchor]を[upper center]にして、縦方向は[Position]の[Y]で調整する。
+ - 【Unity4.6】[Text]の[Inspector]は下にスクロールできる。[Font Size]で大きさを調整、配置を左右中央、[Color]を見やすい色にし、[Pos Y]で見やすい位置に配置する。
 ![Unity画面イメージ1](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img01_01.png)
 - [Player]を[Hierarchy]ビューから[Project]ビューにドラッグ＆ドロップして、プレハブにしておく。
 - [File]>[Save Scene]と[File]>[Save Project]で、保存しておく。
