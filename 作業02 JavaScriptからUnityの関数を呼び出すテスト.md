@@ -16,6 +16,7 @@ JavaScriptからUnityの関数が呼び出せるかを試すため、まずは�
 - 作成した[CMilkcocoa]をドラッグして、[Hierarchy]ビューの[CommMilkcocoa]にドロップする。
 - [CMilkcocoa]をダブルクリックして、コードエディタを開く。
 - JavaScriptから呼び出すログイン用関数login()を追加する。仮実装として、送られてきた名前を現在表示されているPlayerのNameに表示する。
+
 Unity4.5以前はこちら
 ```cs
 	// ログイン処理(Unity4.5版)
