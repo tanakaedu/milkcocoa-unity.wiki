@@ -44,7 +44,7 @@ Unity4.6はこちら
 		}
 	}
 ```
-- 【Unity4.6】Textでエラーが出るので、Textを右クリック>[Refactor]>[using UnityEngine.UI;]を選択。
+- 【Unity4.6】Textでエラーが出るので、Textを右クリック>[Resolve]>[using UnityEngine.UI;]を選択。
 - 上書き保存する。
 - Unityに戻り、エラーが発生していたら修正する。
 - [File]>[Build & Run]を選択して、実行ファイルを更新する。
