@@ -16,13 +16,11 @@ JavaScriptからUnityの関数が呼び出せるかを試すため、まずは�
 - 作成した[CMilkcocoa]をドラッグして、[Hierarchy]ビューの[CommMilkcocoa]にドロップする。
 - [CMilkcocoa]をダブルクリックして、コードエディタを開く。
 - JavaScriptから呼び出すログイン用関数login()を追加する。仮実装として、送られてきた名前を現在表示されているPlayerのNameに表示する。
+Unity4.5以前はこちら
 ```cs
-	// プレイヤーのプレハブ
-	public GameObject prefPlayer = null;
-
-	// ログイン処理
+	// ログイン処理(Unity4.5版)
 	public void login(string nm) {
-		GameObject go = (GameObject)GameObject.Instantiate(prefPlayer);
+		GameObject go = GameObject.FindGameObjectWithTag ("Player");
 		TextMesh[] tex = go.GetComponentsInChildren<TextMesh> ();
 		foreach (TextMesh t in tex) {
 			if (t.name.CompareTo("Name") == 0) {
@@ -31,9 +29,23 @@ JavaScriptからUnityの関数が呼び出せるかを試すため、まずは�
 		}
 	}
 ```
+
+Unity4.6はこちら
+```cs
+	// ログイン処理(Unity4.6)
+	public void login(string nm) {
+		GameObject go = GameObject.FindGameObjectWithTag ("Player");
+		Text [] tex = go.GetComponentsInChildren<Text> ();
+		foreach (Text t in tex) {
+			if (t.name.CompareTo("Name") == 0) {
+				t.text = nm;
+			}
+		}
+	}
+```
+- 【Unity4.6】Textでエラーが出るので、Textを右クリック>[Refactor]>[using UnityEngine.UI;]を選択。
 - 上書き保存する。
 - Unityに戻り、エラーが発生していたら修正する。
-- [Hierarchy]ビューの[CommMilkcocoa]オブジェクトを選択して、[Project]ビューの[Player]プレハブをドラッグして、[Inspector]の[Pref Player]欄にドロップする。
 - [File]>[Build & Run]を選択して、実行ファイルを更新する。
 - ブラウザ上で起動したらここまでOK。
 
