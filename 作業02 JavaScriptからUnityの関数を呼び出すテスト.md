@@ -17,6 +17,10 @@ JavaScriptからUnityの関数が呼び出せるかを試すため、まずは�
 - [CMilkcocoa]をダブルクリックして、コードエディタを開く。
 - JavaScriptから呼び出すログイン用関数login()を追加する。仮実装として、送られてきた名前を現在表示されているPlayerのNameに表示する。
 ```cs
+	// プレイヤーのプレハブ
+	public GameObject prefPlayer = null;
+
+	// ログイン処理
 	public void login(string nm) {
 		GameObject go = (GameObject)GameObject.Instantiate(prefPlayer);
 		TextMesh[] tex = go.GetComponentsInChildren<TextMesh> ();
@@ -29,6 +33,7 @@ JavaScriptからUnityの関数が呼び出せるかを試すため、まずは�
 ```
 - 上書き保存する。
 - Unityに戻り、エラーが発生していたら修正する。
+- [Hierarchy]ビューの[CommMilkcocoa]オブジェクトを選択して、[Project]ビューの[Player]プレハブをドラッグして、[Inspector]の[Pref Player]欄にドロップする。
 - [File]>[Build & Run]を選択して、実行ファイルを更新する。
 - ブラウザ上で起動したらここまでOK。
 
