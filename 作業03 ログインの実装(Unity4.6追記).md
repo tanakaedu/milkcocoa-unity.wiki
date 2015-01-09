@@ -13,7 +13,7 @@
 ````cs
 using UnityEngine;
 using System.Collections;
-using UnityEngine.UI;// Unity4.6用
+// using UnityEngine.UI;// Unity4.6用
 
 public class CPlayer : MonoBehaviour {
 	// 名前の3D Textを記録
