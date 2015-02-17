@@ -1,3 +1,5 @@
+[前へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD01-Unity%E3%81%AEWeb%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E4%BD%9C%E6%88%90%E3%81%97%E3%81%A6%E3%80%81Milkcocoa%E3%81%AE%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%92%E8%BF%BD%E5%8A%A0%28Unity4.6%E8%BF%BD%E8%A8%98%29) | [次へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD03-%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85%28Unity4.6%E8%BF%BD%E8%A8%98%29)
+
 # ここでやること
 - Unity
  - ログイン情報を受け取って、JavaScriptから送られてきた文字列を表示する。
@@ -109,3 +111,5 @@ function clickEvent(){
 
 以上で、JavaScriptからUnityの呼び出し方法が確認できた。
 次は、ログインの実際の動作を実装する。
+
+[前へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD01-Unity%E3%81%AEWeb%E3%83%9A%E3%83%BC%E3%82%B8%E3%82%92%E4%BD%9C%E6%88%90%E3%81%97%E3%81%A6%E3%80%81Milkcocoa%E3%81%AE%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%92%E8%BF%BD%E5%8A%A0%28Unity4.6%E8%BF%BD%E8%A8%98%29) | [次へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD03-%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AE%E5%AE%9F%E8%A3%85%28Unity4.6%E8%BF%BD%E8%A8%98%29)
