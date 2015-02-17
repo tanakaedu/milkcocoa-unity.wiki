@@ -46,7 +46,6 @@
 # MilkcocoaをUnityのWebページに埋め込む
 - 先に生成したwebフォルダを開き、web.htmlをコピーして、index.htmlなどに名前を変更する(web.htmlはリビルドするたびにUnityによって上書きされるので、別のファイルに取っておかないとコードが消えてしまう)
 - index.htmlを開いて、Milkcocoaの読み込みと、テキストエリア、ボタンを追加する。以下に合成したものを示すので、コピペすればよい。
-- 文字コードは[UTF-8(BOM無)]や[UTF-8N]にする。
 
 ```html
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
@@ -196,6 +195,7 @@
 
 - 追加したコードは以下の緑色の6行。
 ![Unity画面イメージ3](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img01_02.png)
+- [名前を付けて保存]などで、文字コードを[UTF-8(BOM無)]や[UTF-8N]にする。
 
 - webフォルダ内に新規テキストを作成して、「main.js」というファイル名にする。文字コードは[UTF-8(BOM無)]や[UTF-8N]。
 - [Milkcocoaの公式ページ](https://mlkcca.com/tutorial/page1.html)のmain.jsをコピーして、上で作成したmain.jsに貼り付ける。
