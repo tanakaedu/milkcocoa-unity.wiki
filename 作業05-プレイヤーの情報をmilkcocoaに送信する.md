@@ -1,3 +1,5 @@
+[前へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD04-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%82%92Unity%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%99%E3%82%8B) | [次へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD06-%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%92%E6%93%8D%E4%BD%9C%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%99%E3%82%8B)
+
 # ここでやること
 - プレイヤーの情報を、一定時間ごとにMilkcocoaに送信する
 - Milkcocoaに届いたデータを、Unityに送る
@@ -109,3 +111,5 @@ chatDataStore.on("send",function(data){
 - webフォルダを他のPCにコピーしたり、Webサーバーにアップロードして、他のPCでindex.htmlを開いても、同様に連携できる。
 
 以上で、自分と他の人のゲームオブジェクトを表示できるようになった。残りは、プレイヤーの移動、座標の送受信、送られてきたオブジェクトの移動処理である。
+
+[前へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD04-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%82%92Unity%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%99%E3%82%8B) | [次へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD06-%E3%83%97%E3%83%AC%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%92%E6%93%8D%E4%BD%9C%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%99%E3%82%8B)
