@@ -1,3 +1,6 @@
+[前へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD00-%E6%96%B9%E9%87%9D%E3%81%AE%E7%A2%BA%E8%AA%8D) | 
+[次へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD02-JavaScript%E3%81%8B%E3%82%89Unity%E3%81%AE%E9%96%A2%E6%95%B0%E3%82%92%E5%91%BC%E3%81%B3%E5%87%BA%E3%81%99%E3%83%86%E3%82%B9%E3%83%88%28Unity4.6%E8%BF%BD%E8%A8%98%29)
+
 # Unityで基本的な状態を作成
 - Unityで新規プロジェクトを作成(milkunityなど)
 - [File]>[Save Scene]で、任意の名前でシーンを保存(milkunityなど)
@@ -204,3 +207,5 @@ Unityの画面の下で、Milkcocoaのチャットが実行できればOK。
 
 ![Unity画面イメージ2](https://raw.githubusercontent.com/tanakaedu/milkcocoa-unity/master/docs/img00_01.png)
 
+[前へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD00-%E6%96%B9%E9%87%9D%E3%81%AE%E7%A2%BA%E8%AA%8D) | 
+[次へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD02-JavaScript%E3%81%8B%E3%82%89Unity%E3%81%AE%E9%96%A2%E6%95%B0%E3%82%92%E5%91%BC%E3%81%B3%E5%87%BA%E3%81%99%E3%83%86%E3%82%B9%E3%83%88%28Unity4.6%E8%BF%BD%E8%A8%98%29)
