@@ -1,3 +1,5 @@
+[前へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD02-JavaScript%E3%81%8B%E3%82%89Unity%E3%81%AE%E9%96%A2%E6%95%B0%E3%82%92%E5%91%BC%E3%81%B3%E5%87%BA%E3%81%99%E3%83%86%E3%82%B9%E3%83%88%28Unity4.6%E8%BF%BD%E8%A8%98%29) | [次へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD04-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%82%92Unity%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%99%E3%82%8B)
+
 # ここでやること
 - Playerオブジェクトに、名前とメッセージを管理する機能を付ける。
 - 同じ名前のPlayerがいる場合は、エラーを返すようにする。
@@ -156,3 +158,5 @@ function login_error() {
 名前に適当な文字を入力して、loginボタンを押してみよう。成功していれば、Unityの画面に球が表示されて、名前が入力したものになる。
 
 まだMilkcocoaの機能を利用していないので、ブラウザを複数開いて、同じ名前でログインを試みても、ログインが可能で、他のブラウザに登場することもない。もうしばらく、他の機能を実装したのち、通信を実装していく。
+
+[前へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD02-JavaScript%E3%81%8B%E3%82%89Unity%E3%81%AE%E9%96%A2%E6%95%B0%E3%82%92%E5%91%BC%E3%81%B3%E5%87%BA%E3%81%99%E3%83%86%E3%82%B9%E3%83%88%28Unity4.6%E8%BF%BD%E8%A8%98%29) | [次へ](https://github.com/tanakaedu/milkcocoa-unity/wiki/%E4%BD%9C%E6%A5%AD04-%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E3%82%92Unity%E3%81%AB%E9%80%81%E4%BF%A1%E3%81%99%E3%82%8B)
